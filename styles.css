@@ -1,0 +1,49 @@
+img {
+	max-width: 60%;
+	height: auto;
+}
+
+.image{
+	display: flex;
+	justify-content: center;
+}
+
+.head{
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	h1{margin: 5px;}
+	h5{margin: 5px;}
+}
+
+.paragraph{
+	margin-left: 5%;
+	margin-right: 5%;
+}
+
+.table{
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	p {font-size: 16px; margin: 10px}
+	h3 {font-size: 20px; margin: 5px}
+}
+
+.link{
+	display: flex;
+	justify-content: center;
+}
+
+#datawrapper-chart-lQXmm{
+	display: flex;
+	justify-content: center;
+	margin-left: 5%;
+	margin-right: 5%;
+}
+
+@media (max-width: 440px){
+	.paragraph{margin-left: 0%;
+	margin-right: 0%;}
+	h1 {font-size: 25px}
+	.table{p{margin: 5px}}
+}
